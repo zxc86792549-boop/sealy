@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box div {
+            height: 50px;
+            transition: all 0.5s;
+        }
+
+        .box .active{
+            height: 300px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <div style="background: pink;">box1</div>
+        <div style="background: yellow;">box2</div>
+        <div style="background: palegreen;">box3</div>
+        <div style="background: paleturquoise;">box4</div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</body>
+<script>
+    $(".box div").click(function () {
+        $(this).addClass("active");
+        $(this).siblings().removeClass("active");
+    });
+</script>
+
+</html>

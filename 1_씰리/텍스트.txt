@@ -1,0 +1,131 @@
+Sealy
+
+<ul class="gnb">
+    <li><a href="#">About Sealy</a>
+        <ul class="depth2">
+            <li><a href="#">Company</a></li>
+            <li><a href="#">Why Sealy</a></li>
+            <li><a href="#">Sealy Korea</a></li>
+            <li><a href="#">Hotel</a></li>
+        </ul>
+    </li>
+    <li><a href="#">Collection</a>
+        <ul class="depth2">
+            <li><a href="#">포스처피딕</a></li>
+            <li><a href="#">포스처프리미어</a></li>
+        </ul>
+    </li>
+    <li><a href="#">Shop</a>
+        <ul class="depth2">
+            <li><a href="#">매트리스</a></li>
+            <li><a href="#">침대</a></li>
+            <li><a href="#">악세서리류</a></li>
+            <li><a href="#">정품안내</a></li>
+        </ul>
+    </li>
+    <li><a href="#">Community</a>
+        <ul class="depth2">
+            <li><a href="#">News</a></li>
+            <li><a href="#">Notice</a></li>
+            <li><a href="#">Event</a></li>
+            <li><a href="#">Review</a></li>
+        </ul>
+    </li>
+</ul>
+                        
+
+매장찾기
+장바구니
+마이페이지
+검색열기
+
+
+<p>SEALY MOTIONFLEX</p>
+<h3>143년 기술력의 집합체<br>
+모션 매트리스</h3>
+
+<p>EXQUISITE H SERIES</p>
+<h3>기술력의 장점<br>
+Exquisite H 출시</h3>
+
+
+01 About Sealy
+
+<h3>Coil <br><span>Technology</span></h3>
+<p>씰리 코일 시스템은 뒤척임을 유발하는 압통점을 완화하여<br>
+신체 굴곡에 최적의 수면 자세를 제공합니다.</p>
+
+<h3>Edge <br><span>Support</span></h3>
+<p>씰리 엣지 서포트 시스템은 매트리스의 쳐짐을 방지하여 <br>
+넓고 안정적인 수면 공간을 완성해 줍니다.</p>
+
+<h3>Comfort <br><span>Layer</span></h3>
+<p>씰리 침대의 충전재는 침대의 느낌(단단함, 부드러움)을<br>
+결정짓는 중요한 요소들 중 하나입니다.</p>
+
+<h3>Other <br><span>Features</span></h3>
+<p>씰리침대는 오랜 연구를 통해 특허를 받은 기술력과 공정을<br>
+바탕으로 프리미엄 제품 생산을 위해 노력합니다.</p>
+
+
+02 Shop
+Sealy's Products
+
+<strong>Granita (그라니타)</strong>
+<span>사이즈 : SS / Q / KI / CK<br>
+컬러 : 라이트브라운, 아이보리</span>
+<span>2,201,000원</span>
+
+<strong>Meringue (머랭)</strong>
+<span>사이즈 : SS / Q / KI / CK<br>
+컬러 : 베이지, 워터그린</span>
+<span>1,606,000원</span>
+
+<strong>Biscotti (비스코티)</strong>
+<span>사이즈 : SS / Q / KI / CK<br>
+컬러 : 베이지, 화이트</span>
+<span>2,031,000원</span>
+
+
+03 Collection
+
+Haynes
+맞춤 숙면 미학을 구현하는 <br>
+럭셔리 하이엔드 컬렉션
+
+Crown Jewel
+씰리 고유의 정형외과적 <br>
+지지력과 최상위 기술력
+
+Exquisite
+현대적으로 재해석된 <br>
+화려함을 지난 엑스퀴짓 라인
+
+
+sealy
+씰리코리아 컴퍼니(유)
+
+대표자 윤종효
+주소 서울특별시 강남구 삼성로 633 (삼성동) 삼광빌딩 3층, 2층
+사업자등록번호 114-86-39564
+개인정보관리책임자 소병준
+통신판매업 신고번호 제 2014-서울강남-01573호
+
+이용약관
+개인정보처리방침
+이메일무단수집거부
+
+Copyright &copy; Sealy korea company. All Rights Reserverd.
+
+고객센터
+1670-2151
+
+월-금 AM 10:00 ~ PM 04:00
+(주말 및 공휴일 휴무,
+1:1 문의게시판을 이용해주세요.)
+
+페이스북
+인스타그램
+트위터
+
+
